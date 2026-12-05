@@ -1,0 +1,6 @@
+{
+  "name": "AI Kisan Mitra",
+  "description": "AI-powered crop health monitoring, pest and disease guidance, and bilingual farming advisory for farmers in Bihar.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
